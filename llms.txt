@@ -1,5 +1,5 @@
 # STD test results turnaround guide (Dubai)
 > Free private tool showing typical waiting times for STD and HIV results: rapid HIV 15-30 minutes; PCR urine/swab and most blood tests 1-3 days; RNA PCR and some PCR panels 2-4 days. Reviewed by a DHA-licensed doctor.
-- Tool: https://std-results-time-dubai.onrender.com/
+- Tool: https://std-results-time-dubai.pages.dev/
 - STD test packages in Dubai: https://stdtest.clinic/std-test-dubai/
 - Home STD test prices (Life Aid): https://std-test-dubai.lifeaid.ae/std-test-prices-dubai/
