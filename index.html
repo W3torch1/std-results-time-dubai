@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When Will My STD Test Results Be Ready? Turnaround Guide (Dubai)</title>
+<meta name="description" content="Free private guide to typical STD and HIV test turnaround times in Dubai: rapid tests, PCR swabs and urine, and blood tests. Pick your tests and see when results usually arrive.">
+<meta name="theme-color" content="#630f9b">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"STD test results turnaround guide","applicationCategory":"HealthApplication","operatingSystem":"Any","isAccessibleForFree":true,"url":"https://std-results-time-dubai.onrender.com/","offers":{"@type":"Offer","price":"0","priceCurrency":"AED"}},
+{"@type":"MedicalWebPage","name":"Typical turnaround times for STD and HIV tests","lastReviewed":"2026-12-22","reviewedBy":{"@type":"Physician","name":"Dr. Kashif Nabi","url":"https://stdtest.clinic/doctor-kashif-nabi/"},"about":{"@type":"MedicalTest","name":"STI testing"},"citation":["https://www.cdc.gov/hiv/testing/index.html","https://www.cdc.gov/std/treatment-guidelines/screening-recommendations.htm"]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How long do STD test results take?","acceptedAnswer":{"@type":"Answer","text":"Rapid tests give a result in about 15 to 30 minutes. PCR tests on urine or swabs and most blood tests usually take 1 to 3 working days, depending on the lab."}},
+{"@type":"Question","name":"Does a fast result mean the test is accurate right now?","acceptedAnswer":{"@type":"Answer","text":"Not always. Accuracy depends on the time since exposure (the window period), not on how fast the lab works. A negative result taken too early may need repeating."}}]}
+]}
+</script>
+<style>
+:root{--p:#630f9b;--a:#b54708;--bg:#faf7fd;--t:#1d1b22;--c:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#16131b;--t:#eee8f5;--c:#221d2a}h2,a{color:#c99bf0!important}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--t);background:var(--bg)}
+header{background:var(--p);color:#fff;padding:28px 20px}header h1{margin:0 0 6px;font-size:1.6rem}header p{margin:0;opacity:.92}
+main{max-width:820px;margin:0 auto;padding:22px 20px}
+.card{background:var(--c);border-radius:14px;padding:20px;margin:0 0 20px;box-shadow:0 1px 4px rgba(0,0,0,.1)}
+h2{color:var(--p);font-size:1.2rem;margin-top:0}a{color:var(--p)}
+label{display:inline-flex;gap:6px;align-items:center;margin:4px 14px 4px 0}
+table{width:100%;border-collapse:collapse}td,th{padding:7px 5px;border-bottom:1px solid #eee;text-align:left;vertical-align:top}th{background:rgba(99,15,155,.08)}
+.warn{color:var(--a);font-weight:600}small{color:#777}
+footer{max-width:820px;margin:0 auto;padding:6px 20px 40px;font-size:.9rem;color:#777}
+</style>
+</head>
+<body>
+<header><h1>When will my STD test results be ready?</h1><p>Pick the tests you are having and when the sample is taken. See the usual waiting time. Nothing you choose leaves your device.</p></header>
+<main>
+<section class="card">
+<h2>1. Your tests</h2>
+<label><input type="checkbox" name="k" value="rh" checked> Rapid HIV</label>
+<label><input type="checkbox" name="k" value="h4"> HIV 4th generation (blood)</label>
+<label><input type="checkbox" name="k" value="hr"> HIV RNA PCR</label>
+<label><input type="checkbox" name="k" value="cg" checked> Chlamydia and gonorrhoea PCR</label>
+<label><input type="checkbox" name="k" value="sy"> Syphilis (blood)</label>
+<label><input type="checkbox" name="k" value="hb"> Hepatitis B or C (blood)</label>
+<label><input type="checkbox" name="k" value="mg"> Mycoplasma, ureaplasma, trichomonas PCR</label>
+<label><input type="checkbox" name="k" value="hs"> Herpes swab PCR</label>
+<p><label>Sample taken on <input type="datetime-local" id="when"></label></p>
+</section>
+<section class="card" aria-live="polite">
+<h2>2. Usual waiting time</h2>
+<div id="out"></div>
+<p><small>Typical ranges only. Each lab sets its own times, and weekends or public holidays can add a day.</small></p>
+</section>
+<section class="card">
+<h2>Fast result or right timing?</h2>
+<p>A quick result is only useful if the test was taken at the right time after the exposure. If it was too early, a negative result may need repeating. You can compare <a href="https://stdtest.clinic/std-test-dubai/">STD test packages in Dubai</a> and the <a href="https://stdtest.clinic/rapid-hiv-test-dubai/">rapid HIV test with results in minutes</a>, or see a clear <a href="https://std-test-dubai.lifeaid.ae/std-test-prices-dubai/">list of home STD test prices from Life Aid</a>.</p>
+</section>
+<section class="card">
+<h2>Medical review and sources</h2>
+<p>Reviewed by Dr. Kashif Nabi, DHA-licensed physician (licence 00230363-003). Last reviewed 22 December 2026. Based on <a href="https://www.cdc.gov/hiv/testing/index.html">CDC HIV testing guidance</a> and the <a href="https://www.cdc.gov/std/treatment-guidelines/screening-recommendations.htm">CDC STI screening recommendations</a>.</p>
+</section>
+</main>
+<footer>General health information, not a diagnosis. Code MIT, content CC BY 4.0. Source on <a href="https://github.com/W3torch1/std-results-time-dubai">GitHub</a>.</footer>
+<script>
+const $=i=>document.getElementById(i);
+const T={rh:['Rapid HIV',0.4,0.5,'minutes'],h4:['HIV 4th generation',24,48],hr:['HIV RNA PCR',48,96],cg:['Chlamydia and gonorrhoea PCR',24,72],sy:['Syphilis',24,72],hb:['Hepatitis B or C',24,72],mg:['Mycoplasma, ureaplasma, trichomonas PCR',48,96],hs:['Herpes swab PCR',48,96]};
+const w=$('when');const d0=new Date();d0.setMinutes(d0.getMinutes()-d0.getTimezoneOffset());w.value=d0.toISOString().slice(0,16);
+const fmt=d=>d.toLocaleString([], {weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+function run(){const s=new Date(w.value||Date.now());const k=[...document.querySelectorAll('[name=k]:checked')].map(c=>c.value);
+ if(!k.length){$('out').textContent='Pick at least one test.';return;}
+ let o='<table><thead><tr><th>Test</th><th>Usual wait</th><th>Expected between</th></tr></thead><tbody>';
+ for(const x of k){const [n,a,b,u]=T[x];const A=new Date(s.getTime()+a*36e5),B=new Date(s.getTime()+b*36e5);
+  o+='<tr><td>'+n+'</td><td>'+(u?'15 to 30 minutes':a/24+' to '+b/24+' days')+'</td><td>'+(u?'Same visit':fmt(A)+' and '+fmt(B))+'</td></tr>';}
+ o+='</tbody></table><p class="warn">If you have severe pain, high fever or the exposure was under 72 hours ago, speak to a doctor now. Do not wait for results.</p>';
+ $('out').innerHTML=o;}
+document.querySelectorAll('input').forEach(i=>i.addEventListener('input',run));run();
+</script>
+</body>
+</html>
